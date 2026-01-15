@@ -1,0 +1,154 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 900px;
+  padding: 10px;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+#cima {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#cima img {
+  width: 230px;
+  height: 38px;
+}
+
+#cima h1 {
+  font-size: 26px;
+  font-weight: bold;
+  width: 550px;
+}
+
+/* =========================
+   FORMULÁRIO
+========================= */
+form fieldset {
+  border: 2px solid #000;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+label.forma {
+  font-weight: bold;
+  font-size: 16px;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+/* Inputs padrão */
+input,
+select {
+  height: 28px;
+  border-radius: 5px;
+  border: 1px solid #888;
+  padding: 4px;
+  margin: 4px;
+}
+
+/* Inputs grandes */
+input[type="text"] {
+  font-size: 14px;
+}
+
+/* =========================
+   ITENS DO PEDIDO
+========================= */
+.pedido {
+  display: flex;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.pedido .quantidade {
+  flex: 2;
+  text-align: center;
+  
+}
+
+.pedido .descricao {
+  flex: 3;
+}
+
+.pedido .obs {
+  flex: 2;
+}
+
+/* Linha de item */
+.linha-item {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.linha-item .quantidade {
+  /* Largura do QT */
+  width: 70px; 
+  text-align: center;
+}
+
+.linha-item .produto {
+  flex: 3;
+}
+
+.linha-item .obs {
+  flex: 2;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+button,
+#imprimir {
+  height: 32px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid #888;
+  background-color: #f5f5f5;
+}
+
+button:hover,
+#imprimir:hover {
+  background-color: #888;
+  color: #fff;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.btn-excluir {
+  background: #fff;
+  border: 1px solid #c00;
+  color: #c00;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 0 8px;
+  font-size: 16px;
+}
+
+.btn-excluir:hover {
+  background: #c00;
+  color: #fff;
+}
+
+@media print {
+  body {
+    zoom: 80%;
+  }
+}
+
